@@ -359,12 +359,14 @@ nav a.nav-products { color: #315a86; font-weight: 600; }
 .intro .lead { margin-bottom: 0; }
 .product-tiles {
   display: grid;
+  align-items: stretch;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 24px;
   padding-bottom: 110px;
 }
 .product-tile {
   display: flex; flex-direction: column;
+  height: 100%;
   text-decoration: none;
   border: 1px solid var(--line);
   border-radius: 20px;
@@ -374,11 +376,12 @@ nav a.nav-products { color: #315a86; font-weight: 600; }
   transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease;
 }
 .product-tile:hover { transform: translateY(-2px); border-color: #aab9c8; box-shadow: 0 18px 42px rgba(46,68,91,.14); }
-.product-tile img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; background: #d5dee8; }
-.product-tile-copy { padding: 26px 28px 30px; }
+.product-tile img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: center; background: #d5dee8; }
+.product-tile img.tile-img-lpg { object-position: center 12%; }
+.product-tile-copy { padding: 26px 28px 30px; flex: 1 1 auto; display: flex; flex-direction: column; }
 .product-tile-copy h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); letter-spacing: -.03em; margin-bottom: 10px; }
 .product-tile-copy p:not(.eyebrow) { color: var(--muted); margin: 0 0 18px; }
-.tile-link { color: var(--blue); font-weight: 700; }
+.tile-link { color: var(--blue); font-weight: 700; margin-top: auto; }
 
 /* LPG Universal */
 .app-shot-grid.five { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 22px; }

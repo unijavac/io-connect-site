@@ -457,3 +457,5 @@ nav a.nav-products { color: #315a86; font-weight: 600; }
   .download-section + .download-section { margin-top: -50px; }
 }
 .profile-row > .profile-wide { grid-column: 1 / -1; grid-row: auto; }
+.nowrap { white-space: nowrap; }
+.brand { white-space: nowrap; }

@@ -462,3 +462,11 @@ nav a.nav-products { color: #315a86; font-weight: 600; }
 .profile-row > .profile-wide { grid-column: 1 / -1; grid-row: auto; }
 .nowrap { white-space: nowrap; }
 .brand { white-space: nowrap; }
+
+/* LPG Universal — nagłówek: kolumny elastyczne (bez sztywnego minimum 480 + 708 px,
+   przez które zdjęcie wychodziło za prawą krawędź przy oknach 861–1254 px). */
+.hero.hero-lpg { grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); }
+.hero.hero-lpg .hero-copy { min-width: 0; }
+@media (max-width: 860px) {
+  .hero.hero-lpg { grid-template-columns: 1fr; }
+}
